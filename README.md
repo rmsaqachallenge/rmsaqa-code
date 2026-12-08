@@ -28,6 +28,11 @@ The RMS-AQA dataset contains both synthetic and recorded data. The training set 
 
 The downloadable release contains the training and validation splits, including audio clips and their corresponding question-answer pairs. Download the dataset from the [RMS-AQA Dataset](https://huggingface.co/datasets/PeacefulData/RMS-AQA).
 
+### Dataset updates
+
+- **Synthetic data:** Issues were identified in some simulated room impulse responses (RIRs). Affected samples were removed from the training set, and the synthetic validation set was reselected.
+- **Recorded validation data:** Incorrect direction annotations in some samples were corrected.
+
 ### QA JSONL schema
 
 Each record contains a 10-second audio segment and its two-stage question pair. Stage 1 identifies the sound events present in the scene; Stage 2 asks a complex spatio-temporal question conditioned on the Stage 1 context. For multiple-choice questions, `answer` is the option letter and `options` maps each letter to its text. Stage 2 questions additionally carry `category_id` (`1`–`6`: SC, SL, TD, TR, SR, AP) and `category_name`.
