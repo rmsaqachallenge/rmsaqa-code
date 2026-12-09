@@ -87,6 +87,8 @@ To preserve the semantic capabilities of large audio-language models (LALMs), th
 
 ## Results
 
+The results below use the updated validation set described in [Dataset updates](#dataset-updates). Best results in each column are shown in **bold**.
+
 **Table 1.** Overall and category-wise accuracy (%) on the RMS-AQA validation set. `A_S1`, `A_S2`, and `A_GS2` denote Stage-1, raw Stage-2, and grounded Stage-2 accuracy, respectively. Rows marked “+ SpatialAug” report the adapted versions of the corresponding backbones.
 
 <table>
@@ -116,17 +118,17 @@ To preserve the semantic capabilities of large audio-language models (LALMs), th
     </tr>
   </thead>
   <tbody>
-    <tr><td style="white-space: nowrap;">Audio&nbsp;Flamingo&nbsp;3</td><td>41.02</td><td>34.00</td><td>15.78</td><td>29.50</td><td>31.10</td><td>28.10</td><td>39.00</td><td>40.10</td><td>36.20</td><td>9.80</td><td>14.60</td><td>14.60</td><td>17.30</td><td>20.80</td><td>17.60</td></tr>
-    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>63.98</td><td>52.60</td><td>39.10</td><td>59.10</td><td>36.40</td><td>48.90</td><td>45.40</td><td>57.30</td><td>68.50</td><td>46.40</td><td>25.20</td><td>36.90</td><td>29.80</td><td>44.30</td><td>52.00</td></tr>
-    <tr><td style="white-space: nowrap;">Audio&nbsp;Flamingo&nbsp;Next</td><td>41.18</td><td>35.57</td><td>15.95</td><td>35.40</td><td>31.90</td><td>28.30</td><td>37.70</td><td>40.30</td><td>39.80</td><td>13.10</td><td>14.20</td><td>13.20</td><td>16.10</td><td>19.90</td><td>19.20</td></tr>
-    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>65.93</td><td>60.23</td><td>45.17</td><td>69.30</td><td>40.80</td><td>62.70</td><td>47.90</td><td>62.20</td><td>78.50</td><td>54.50</td><td>29.00</td><td>46.40</td><td>33.40</td><td>49.30</td><td>58.40</td></tr>
-    <tr><td style="white-space: nowrap;">MiDashengLM</td><td>23.63</td><td>34.97</td><td>9.40</td><td>46.20</td><td>28.40</td><td>24.00</td><td>36.40</td><td>39.60</td><td>35.20</td><td>13.90</td><td>6.80</td><td>6.70</td><td>9.60</td><td>10.80</td><td>8.60</td></tr>
-    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>66.85</td><td>59.70</td><td>44.68</td><td>66.10</td><td>40.20</td><td>62.80</td><td>47.10</td><td>60.70</td><td>81.30</td><td>50.00</td><td>28.80</td><td>48.10</td><td>33.40</td><td>47.70</td><td>60.10</td></tr>
-    <tr><td style="white-space: nowrap;">Qwen3-Omni</td><td>37.70</td><td>34.90</td><td>16.72</td><td>43.40</td><td>26.80</td><td>32.60</td><td>27.80</td><td>40.70</td><td>38.10</td><td>17.90</td><td>13.30</td><td>15.50</td><td>14.40</td><td>22.40</td><td>16.80</td></tr>
-    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>66.70</td><td>63.45</td><td>48.93</td><td>69.40</td><td>42.20</td><td>71.20</td><td>52.50</td><td>66.40</td><td>79.00</td><td>54.20</td><td>31.40</td><td>54.40</td><td>38.30</td><td>54.40</td><td>60.90</td></tr>
-    <tr><td style="white-space: nowrap;">GPT&nbsp;Audio&nbsp;1.5</td><td>37.28</td><td>33.05</td><td>17.07</td><td>43.50</td><td>21.70</td><td>25.70</td><td>21.80</td><td>37.30</td><td>48.30</td><td>23.60</td><td>10.80</td><td>12.40</td><td>11.50</td><td>19.30</td><td>24.80</td></tr>
-    <tr><td style="white-space: nowrap;">Gemini&nbsp;3.1&nbsp;Pro</td><td>52.45</td><td>46.42</td><td>29.55</td><td>50.00</td><td>29.40</td><td>56.40</td><td>33.40</td><td>57.20</td><td>52.10</td><td>32.70</td><td>18.30</td><td>32.50</td><td>22.90</td><td>36.80</td><td>34.10</td></tr>
-    <tr><td style="white-space: nowrap;">Qwen3.8-Omni-Flash</td><td>59.63</td><td>54.53</td><td>36.38</td><td>57.80</td><td>36.60</td><td>68.50</td><td>38.40</td><td>64.30</td><td>61.60</td><td>39.40</td><td>24.40</td><td>44.10</td><td>26.80</td><td>43.60</td><td>40.00</td></tr>
+    <tr><td style="white-space: nowrap;">Audio&nbsp;Flamingo&nbsp;3</td><td>40.87</td><td>31.87</td><td>14.70</td><td>27.20</td><td>30.60</td><td>29.00</td><td>33.80</td><td>37.70</td><td>32.90</td><td>8.00</td><td>13.80</td><td>15.10</td><td>15.30</td><td>19.80</td><td>16.20</td></tr>
+    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>65.53</td><td>60.43</td><td>45.10</td><td>68.60</td><td>43.60</td><td>59.00</td><td>52.40</td><td>62.60</td><td>76.40</td><td>53.70</td><td>33.00</td><td>43.80</td><td>32.80</td><td>47.30</td><td>60.00</td></tr>
+    <tr><td style="white-space: nowrap;">Audio&nbsp;Flamingo&nbsp;Next</td><td>42.50</td><td>33.17</td><td>15.85</td><td>31.70</td><td>31.00</td><td>28.20</td><td>31.00</td><td>39.20</td><td>37.90</td><td>10.60</td><td>15.90</td><td>15.80</td><td>13.00</td><td>20.90</td><td>18.90</td></tr>
+    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>66.02</td><td>60.97</td><td>46.48</td><td>69.70</td><td>44.00</td><td>59.80</td><td>54.20</td><td>61.00</td><td>77.10</td><td><strong>56.60</strong></td><td>33.00</td><td>44.60</td><td>36.20</td><td>46.80</td><td>61.70</td></tr>
+    <tr><td style="white-space: nowrap;">MiDashengLM</td><td>24.82</td><td>33.30</td><td>9.65</td><td>45.70</td><td>29.80</td><td>25.20</td><td>29.20</td><td>38.70</td><td>31.20</td><td>14.70</td><td>8.50</td><td>7.20</td><td>7.90</td><td>12.00</td><td>7.60</td></tr>
+    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td><strong>70.38</strong></td><td>60.52</td><td>47.67</td><td>68.60</td><td>44.10</td><td>56.30</td><td>53.80</td><td>61.00</td><td>79.30</td><td>56.00</td><td><strong>34.40</strong></td><td>44.90</td><td><strong>38.80</strong></td><td>48.00</td><td><strong>63.90</strong></td></tr>
+    <tr><td style="white-space: nowrap;">Qwen3-Omni</td><td>34.40</td><td>38.38</td><td>15.53</td><td>49.80</td><td>29.80</td><td>35.70</td><td>26.60</td><td>41.30</td><td>47.10</td><td>17.10</td><td>11.20</td><td>15.60</td><td>11.00</td><td>18.90</td><td>19.40</td></tr>
+    <tr><td style="white-space: nowrap;">+&nbsp;SpatialAug</td><td>67.00</td><td><strong>65.08</strong></td><td><strong>49.63</strong></td><td><strong>71.10</strong></td><td>45.20</td><td><strong>70.60</strong></td><td><strong>55.80</strong></td><td><strong>67.60</strong></td><td><strong>80.20</strong></td><td>56.10</td><td>33.50</td><td><strong>54.70</strong></td><td>38.50</td><td><strong>52.30</strong></td><td>62.70</td></tr>
+    <tr><td style="white-space: nowrap;">GPT&nbsp;Audio&nbsp;1.5</td><td>39.65</td><td>35.20</td><td>18.83</td><td>45.50</td><td>28.40</td><td>26.00</td><td>20.40</td><td>37.20</td><td>53.70</td><td>25.30</td><td>14.30</td><td>13.50</td><td>11.10</td><td>20.30</td><td>28.50</td></tr>
+    <tr><td style="white-space: nowrap;">Gemini&nbsp;3.1&nbsp;Pro</td><td>59.67</td><td>53.57</td><td>36.98</td><td>61.30</td><td>36.70</td><td>60.40</td><td>31.20</td><td>61.00</td><td>70.80</td><td>43.70</td><td>23.80</td><td>40.70</td><td>22.60</td><td>43.60</td><td>47.50</td></tr>
+    <tr><td style="white-space: nowrap;">Qwen3.8-Omni-Flash</td><td>62.77</td><td>56.70</td><td>39.88</td><td>64.00</td><td><strong>47.10</strong></td><td>67.40</td><td>32.70</td><td>63.20</td><td>65.80</td><td>41.80</td><td>33.30</td><td>46.90</td><td>25.00</td><td>45.50</td><td>46.80</td></tr>
   </tbody>
 </table>
 
